@@ -5,5 +5,6 @@ import (
 )
 
 func main() {
-	fmt.Println("hello world!")
+	cfg := loadConfig()
+	fmt.Println(cfg)
 }
